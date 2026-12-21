@@ -1,0 +1,4 @@
+requests
+singer-python
+backoff
+pytest

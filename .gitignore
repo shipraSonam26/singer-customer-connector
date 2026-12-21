@@ -1,0 +1,15 @@
+cat > .gitignore <<'EOF'
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+config.json
+state.json
+customers.jsonl
+output.jsonl
+
+.env
+.DS_Store
+EOF
