@@ -9,7 +9,9 @@ config.json
 state.json
 customers.jsonl
 output.jsonl
-
+data/
 .env
 .DS_Store
 EOF
+*.singer
+*.log
